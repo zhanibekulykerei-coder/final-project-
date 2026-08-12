@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — Бойцовский клуб</title>
+    <script>(function(){try{if(localStorage.getItem("fight-club-theme")==="light"){document.documentElement.setAttribute("data-theme","light");}}catch(e){}})();</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="theme.css">
+    <meta name="theme-color" content="#0c0a09">
+</head>
+<body>
+    <header class="site-header sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-5 flex items-center justify-between gap-3">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="logo.png" alt="Fight Club logo" width="56" height="56" decoding="async" class="w-12 h-12 sm:w-14 sm:h-14 object-cover rounded">
+                <span class="text-lg sm:text-xl logo-text">FIGHT<span class="logo-accent">_</span>CLUB</span>
+            </a>
+            <div class="flex items-center gap-3 sm:gap-5">
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="nav-link" data-i18n="nav.home">Главная</a>
+                    <a href="catalog.html" class="nav-link" data-i18n="nav.catalog">Каталог</a>
+                    <a href="index.html#contacts" class="nav-link" data-i18n="nav.contacts">Контакты</a>
+                    <a href="#rules" class="nav-link" data-i18n="nav.rules">Правила</a>
+                </nav>
+                <div class="lang-switcher" aria-label="Language switcher">
+                    <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+                    <button type="button" class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <div class="theme-switcher" aria-label="Theme switcher">
+                    <button type="button" class="theme-btn active" data-theme-btn="dark" aria-label="Тёмная тема"><i class="fa-solid fa-moon"></i></button>
+                    <button type="button" class="theme-btn" data-theme-btn="light" aria-label="Светлая тема"><i class="fa-solid fa-sun"></i></button>
+                </div>
+            </div>
+            <button id="menu-toggle" type="button" class="menu-btn md:hidden inline-flex items-center justify-center w-10 h-10" aria-label="Открыть меню" aria-expanded="false">
+                <i class="fa-solid fa-bars text-lg"></i>
+            </button>
+        </div>
+        <nav id="mobile-menu" class="hidden md:hidden border-t border-[rgba(201,162,39,0.2)] section-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col gap-1">
+                <a href="index.html" class="nav-link py-3" data-i18n="nav.home">Главная</a>
+                <a href="catalog.html" class="nav-link py-3" data-i18n="nav.catalog">Каталог</a>
+                <a href="index.html#contacts" class="nav-link py-3" data-i18n="nav.contacts">Контакты</a>
+                <a href="#rules" class="nav-link py-3" data-i18n="nav.rules">Правила</a>
+                <div class="mt-2 pt-2 border-t border-[rgba(201,162,39,0.2)] flex flex-col gap-3">
+                    <div class="lang-switcher justify-start" aria-label="Language switcher">
+                        <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+                        <button type="button" class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                    <div class="theme-switcher justify-start" aria-label="Theme switcher">
+                        <button type="button" class="theme-btn active" data-theme-btn="dark" aria-label="Тёмная тема"><i class="fa-solid fa-moon"></i></button>
+                        <button type="button" class="theme-btn" data-theme-btn="light" aria-label="Светлая тема"><i class="fa-solid fa-sun"></i></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-bg min-h-[420px] sm:h-[520px] flex items-center py-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
+                <p class="label-classic mb-4">// МОДУЛЬ МАГАЗИНА</p>
+                <h1 class="title-classic text-2xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6 text-white" data-i18n="catalog.heroTitle">Каталог экипировки</h1>
+                <p class="text-base sm:text-xl text-[#888] max-w-3xl mx-auto mb-8 sm:mb-10" data-i18n="catalog.heroText">
+                    Полный ассортимент для боевых искусств. Быстрое оформление, корзина и доставка по России.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#shop" class="btn-cyber btn-lift inline-flex items-center justify-center gap-3 px-6 py-3.5 sm:py-4 w-full sm:w-auto" data-i18n="catalog.shopButton">
+                        В магазин
+                        <i class="fa-solid fa-store"></i>
+                    </a>
+                    <a href="#cart-section" class="btn-cyber-outline btn-lift inline-flex items-center justify-center gap-3 px-6 py-3.5 sm:py-4 w-full sm:w-auto" data-i18n="catalog.cartButton">
+                        Корзина
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-12 sm:py-16 md:py-20" id="shop">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 sm:mb-10">
+                    <div>
+                        <span class="cyber-label">// FULL INVENTORY</span>
+                        <h2 class="text-2xl sm:text-4xl md:text-5xl font-bold mt-2 text-white" data-i18n="catalog.inventoryTitle">Экипировка для всех боев</h2>
+                    </div>
+                    <div id="category-filters" class="flex flex-wrap gap-2 sm:gap-3"></div>
+                </div>
+
+                <div id="shop-grid" class="flex flex-wrap gap-4 sm:gap-6 md:gap-8"></div>
+
+                <div class="flex justify-center mt-10 sm:mt-12">
+                    <button id="moreButton" type="button" class="btn-cyber-outline btn-lift inline-flex items-center justify-center gap-3 px-6 py-3.5 sm:py-4" data-i18n="catalog.moreButton">
+                        Загрузить ещё
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-12 sm:py-16 md:py-20 section-bg border-t border-[rgba(201,162,39,0.2)]" id="cart-section">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <div class="grid gap-6 sm:gap-10 lg:grid-cols-[1.4fr_0.8fr]">
+                    <div class="cyber-panel p-5 sm:p-8">
+                        <div class="flex items-center justify-between mb-6 gap-3">
+                            <div>
+                                <span class="cyber-label">// CART</span>
+                                <h2 class="text-2xl sm:text-4xl font-bold mt-2 text-white" data-i18n="cart.title">Ваши товары</h2>
+                            </div>
+                            <div id="cart-count" class="text-[#888] font-mono text-sm">0 товаров</div>
+                        </div>
+                        <div id="cart-items" class="flex flex-wrap gap-4"></div>
+                        <div id="cart-empty-message" class="text-[#555] py-10 text-center font-mono text-sm" data-i18n="cart.empty">
+                            &gt; Корзина пуста. Добавьте товар из каталога.
+                        </div>
+                        <div class="mt-8 border-t border-[rgba(201,162,39,0.2)] pt-6">
+                            <div class="flex items-center justify-between text-[#ccc] text-lg mb-6 font-mono">
+                                <span data-i18n="cart.totalLabel">ИТОГО</span>
+                                <strong id="cart-total" class="price text-2xl">0 ₽</strong>
+                            </div>
+                            <button id="checkout-open" class="btn-cyber btn-lift w-full inline-flex items-center justify-center gap-3 px-6 py-4" data-i18n="cart.checkoutButton">
+                                Оформить заказ
+                                <i class="fa-solid fa-credit-card"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <aside class="space-y-6 sm:space-y-8">
+                        <div class="cyber-panel p-6 sm:p-8">
+                            <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-[#c9a227]" data-i18n="cart.tipTitle">// СОВЕТ</h3>
+                            <p class="text-[#888] leading-relaxed" data-i18n="cart.tipText">
+                                Выбирайте одежду по размеру и типу тренировки. Для интенсивных нагрузок — быстросохнущие материалы и компрессионные модели.
+                            </p>
+                        </div>
+                        <div class="cyber-panel p-6 sm:p-8">
+                            <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-[#e3c667]" data-i18n="cart.guaranteeTitle">// ГАРАНТИЯ</h3>
+                            <p class="text-[#888] leading-relaxed" data-i18n="cart.guaranteeText">
+                                Только проверенные товары. Изменить заказ можно до оформления или через менеджера.
+                            </p>
+                        </div>
+                    </aside>
+                </div>
+
+                <div id="checkout-panel" class="mt-8 sm:mt-12 hidden cyber-panel p-5 sm:p-8">
+                    <div class="flex items-start justify-between mb-6 gap-3">
+                        <div>
+                            <span class="cyber-label">// CHECKOUT</span>
+                            <h2 class="text-2xl sm:text-4xl font-bold mt-2 text-white" data-i18n="checkout.title">Оформление заказа</h2>
+                            <p class="text-[#888] mt-3 max-w-2xl font-mono text-sm" data-i18n="checkout.caption">&gt; Заполните форму для завершения транзакции.</p>
+                        </div>
+                        <button id="checkout-close" class="text-[#888] hover:text-[#8a2334] transition" title="Закрыть">
+                            <i class="fa-solid fa-xmark text-xl"></i>
+                        </button>
+                    </div>
+                    <form id="checkout-form" class="grid gap-6">
+                        <div class="grid gap-4 sm:grid-cols-2">
+                            <label class="block">
+                                <span class="form-label" data-i18n="checkout.nameLabel">&gt; Имя</span>
+                                <input type="text" name="name" required class="cyber-input mt-2 w-full px-5 py-4" data-i18n-placeholder="checkout.namePlaceholder" placeholder="Иван Иванов">
+                            </label>
+                            <label class="block">
+                                <span class="form-label" data-i18n="checkout.phoneLabel">&gt; Телефон</span>
+                                <input type="tel" name="phone" required class="cyber-input mt-2 w-full px-5 py-4" data-i18n-placeholder="checkout.phonePlaceholder" placeholder="+7 (999) 123-45-67">
+                            </label>
+                        </div>
+                        <label class="block">
+                            <span class="form-label" data-i18n="checkout.emailLabel">&gt; Email</span>
+                            <input type="email" name="email" required class="cyber-input mt-2 w-full px-5 py-4" data-i18n-placeholder="checkout.emailPlaceholder" placeholder="you@example.com">
+                        </label>
+                        <label class="block">
+                            <span class="form-label" data-i18n="checkout.addressLabel">&gt; Адрес доставки</span>
+                            <input type="text" name="address" required class="cyber-input mt-2 w-full px-5 py-4" data-i18n-placeholder="checkout.addressPlaceholder" placeholder="Город, улица, дом">
+                        </label>
+                        <label class="block">
+                            <span class="form-label" data-i18n="checkout.paymentLabel">&gt; Метод оплаты</span>
+                            <select id="payment-method" name="paymentMethod" class="cyber-input mt-2 w-full px-5 py-4">
+                                <option value="card" data-i18n="checkout.paymentCard">Оплата картой</option>
+                                <option value="cash" data-i18n="checkout.paymentCash">Наличные при доставке</option>
+                                <option value="bank" data-i18n="checkout.paymentBank">Банковский перевод</option>
+                            </select>
+                        </label>
+                        <div id="card-fields" class="grid gap-4 sm:grid-cols-3">
+                            <label class="block">
+                                <span class="form-label" data-i18n="checkout.cardNumberLabel">&gt; Номер карты</span>
+                                <input type="text" name="cardNumber" class="cyber-input mt-2 w-full px-5 py-4" data-i18n-placeholder="checkout.cardNumberPlaceholder" placeholder="1234 5678 9012 3456">
+                            </label>
+                            <label class="block">
+                                <span class="form-label" data-i18n="checkout.cardExpiryLabel">&gt; Срок</span>
+                                <input type="text" name="cardExpiry" class="cyber-input mt-2 w-full px-5 py-4" data-i18n-placeholder="checkout.cardExpiryPlaceholder" placeholder="MM/ГГ">
+                            </label>
+                            <label class="block">
+                                <span class="form-label" data-i18n="checkout.cardCvcLabel">&gt; CVC</span>
+                                <input type="text" name="cardCvc" class="cyber-input mt-2 w-full px-5 py-4" data-i18n-placeholder="checkout.cardCvcPlaceholder" placeholder="123">
+                            </label>
+                        </div>
+                        <label class="block">
+                            <span class="form-label" data-i18n="checkout.commentLabel">&gt; Комментарий</span>
+                            <textarea name="comment" rows="4" class="cyber-input mt-2 w-full px-5 py-4" data-i18n-placeholder="checkout.commentPlaceholder" placeholder="Размер, время доставки..."></textarea>
+                        </label>
+                        <button type="submit" class="btn-cyber btn-lift inline-flex items-center justify-center gap-3 px-6 py-4" data-i18n="checkout.submitButton">
+                            Оплатить и оформить
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div id="checkout-success" class="checkout-success-box mt-6 hidden p-6">
+                        <p class="font-semibold mb-2" data-i18n="checkout.successTitle">Заказ оформлен!</p>
+                        <p data-i18n="checkout.successText">Спасибо за покупку. Мы свяжемся с вами для подтверждения и доставки.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

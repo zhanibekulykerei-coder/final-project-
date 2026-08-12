@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>БОЙЦОВСКИЙ КЛУБ — Дом бойца</title>
+    <script>(function(){try{if(localStorage.getItem("fight-club-theme")==="light"){document.documentElement.setAttribute("data-theme","light");}}catch(e){}})();</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="theme.css">
+    <meta name="theme-color" content="#0c0a09">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-5 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <img src="logo.png" alt="Fight Club logo" width="56" height="56" decoding="async" class="w-12 h-12 sm:w-14 sm:h-14 object-cover rounded">
+                <span class="text-lg sm:text-xl logo-text">FIGHT<span class="logo-accent">_</span>CLUB</span>
+            </div>
+            <div class="flex items-center gap-3 sm:gap-5">
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#about" class="nav-link" data-i18n="nav.home">Главная</a>
+                    <a href="catalog.html" class="nav-link" data-i18n="nav.catalog">Каталог</a>
+                    <a href="#rules" class="nav-link" data-i18n="nav.rules">Правила</a>
+                    <a href="#contacts" class="nav-link" data-i18n="nav.contacts">Контакты</a>
+                </nav>
+                <div class="lang-switcher" aria-label="Language switcher">
+                    <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+                    <button type="button" class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <div class="theme-switcher" aria-label="Theme switcher">
+                    <button type="button" class="theme-btn active" data-theme-btn="dark" aria-label="Тёмная тема"><i class="fa-solid fa-moon"></i></button>
+                    <button type="button" class="theme-btn" data-theme-btn="light" aria-label="Светлая тема"><i class="fa-solid fa-sun"></i></button>
+                </div>
+            </div>
+            <button id="menu-toggle" type="button" class="menu-btn md:hidden inline-flex items-center justify-center w-10 h-10" aria-label="Открыть меню" aria-expanded="false">
+                <i class="fa-solid fa-bars text-lg"></i>
+            </button>
+        </div>
+        <nav id="mobile-menu" class="hidden md:hidden border-t border-[rgba(201,162,39,0.2)] section-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col gap-1">
+                <a href="#about" class="nav-link py-3" data-i18n="nav.home">Главная</a>
+                <a href="catalog.html" class="nav-link py-3" data-i18n="nav.catalog">Каталог</a>
+                <a href="#rules" class="nav-link py-3" data-i18n="nav.rules">Правила</a>
+                <a href="#contacts" class="nav-link py-3" data-i18n="nav.contacts">Контакты</a>
+                <div class="mt-2 pt-2 border-t border-[rgba(201,162,39,0.2)] flex flex-col gap-3">
+                    <div class="lang-switcher justify-start" aria-label="Language switcher">
+                        <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+                        <button type="button" class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                    <div class="theme-switcher justify-start" aria-label="Theme switcher">
+                        <button type="button" class="theme-btn active" data-theme-btn="dark" aria-label="Тёмная тема"><i class="fa-solid fa-moon"></i></button>
+                        <button type="button" class="theme-btn" data-theme-btn="light" aria-label="Светлая тема"><i class="fa-solid fa-sun"></i></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="about" class="hero-bg flex items-center py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 text-center">
+            <p class="label-classic mb-4" data-i18n="hero.tag">// БОЙЦОВСКИЙ КЛУБ — ДОМ БОЙЦА</p>
+            <h1 class="title-classic text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 text-white" data-i18n="hero.title" data-text="ЭКИПИРОВКА ДЛЯ БОЙЦОВ">
+                ЭКИПИРОВКА ДЛЯ БОЙЦОВ
+            </h1>
+            <p class="hero-sub text-base sm:text-lg md:text-xl text-[#888] max-w-2xl mx-auto" data-i18n="hero.subtitle">
+                Профессиональное снаряжение для тренировок, спаррингов и боев.<br>
+                <span class="text-[#c9a227] font-mono text-sm tracking-widest">[ SYSTEM ONLINE ]</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section id="catalog" class="py-12 sm:py-16 md:py-20 section-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+
+            <div class="grid gap-6 sm:grid-cols-2 md:grid-cols-3 mb-12 sm:mb-16 md:mb-20">
+                <article class="cyber-panel p-6 sm:p-8">
+                    <h3 class="text-lg sm:text-xl font-semibold text-[#c9a227] mb-4" data-i18n="features.prof.title">// ПРОФ. ЭКИПИРОВКА</h3>
+                    <p class="text-[#888] leading-relaxed" data-i18n="features.prof.text">Лучшие материалы, проверенная защита и свободный комфорт во время тренировок, спаррингов и соревнований.</p>
+                </article>
+                <article class="cyber-panel p-6 sm:p-8">
+                    <h3 class="text-lg sm:text-xl font-semibold text-[#8a2334] mb-4" data-i18n="features.delivery.title">// БЫСТРАЯ ДОСТАВКА</h3>
+                    <p class="text-[#888] leading-relaxed" data-i18n="features.delivery.text">Выберите товар, оформите заказ и оплатите картой прямо на сайте. Доставка по России в кратчайшие сроки.</p>
+                </article>
+                <article class="cyber-panel p-6 sm:p-8 sm:col-span-2 md:col-span-1">
+                    <h3 class="text-lg sm:text-xl font-semibold text-[#e3c667] mb-4" data-i18n="features.support.title">// ПОДДЕРЖКА 24/7</h3>
+                    <p class="text-[#888] leading-relaxed" data-i18n="features.support.text">Поможем подобрать размер и тренировочный комплект, ответим на все вопросы по заказу и доставке.</p>
+                </article>
+            </div>
+
+            <!-- ХИТЫ ПРОДАЖ -->
+            <div class="mb-12 sm:mb-16 md:mb-20">
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4 mb-8 sm:mb-10">
+                    <div>
+                        <span class="cyber-label">★ COMBAT HITS</span>
+                        <h2 class="text-2xl sm:text-4xl md:text-5xl font-bold mt-2 text-white" data-i18n="hits.title">Самые востребованные</h2>
+                    </div>
+                    <a href="catalog.html" class="catalog-link link-cyber" data-i18n="hits.fullCatalog">Полный каталог →</a>
+                </div>
+                <div id="hits-container" class="flex flex-wrap gap-4 sm:gap-6 md:gap-8"></div>
+            </div>
+
+            <!-- ИГРА: КОЛЕСО ПРОМОКОДОВ -->
+            <section id="promo-game" class="promo-game-section">
+                <div class="text-center mb-8 sm:mb-10">
+                    <span class="cyber-label">// BONUS ROUND</span>
+                    <h2 class="text-2xl sm:text-4xl md:text-5xl font-bold mt-2 text-white" data-i18n="promo.title">Колесо бойца</h2>
+                    <p class="max-w-2xl mx-auto text-[#888] font-mono text-sm mt-3" data-i18n="promo.subtitle">
+                        &gt; Крутани колесо и получи промокод на скидку.
+                    </p>
+                </div>
+
+                <div class="promo-game-inner">
+                    <div class="wheel-wrap">
+                        <div class="wheel-pointer"></div>
+                        <div id="promo-wheel" class="promo-wheel"></div>
+                    </div>
+
+                    <div class="promo-game-panel cyber-panel p-6 sm:p-8">
+                        <div id="promo-idle-state">
+                            <p class="text-[#888] font-mono text-sm mb-5" data-i18n="promo.hint">Один бой — один шанс на трофей. Жми и получай код на скидку.</p>
+                            <button id="promo-spin-btn" type="button" class="btn-cyber btn-lift w-full px-5 py-3 text-sm sm:text-base">
+                                <span data-i18n="promo.spinBtn">Крутить колесо</span>
+                            </button>
+                        </div>
+                        <div id="promo-result-state" class="hidden">
+                            <p class="text-[#888] font-mono text-sm mb-2" data-i18n="promo.won">Ты выбил трофей:</p>
+                            <div id="promo-discount-label" class="promo-discount-label"></div>
+                            <div class="promo-code-box">
+                                <span id="promo-code-value" class="promo-code-value"></span>
+                                <button id="promo-copy-btn" type="button" class="promo-copy-btn" data-i18n="promo.copy">Копировать</button>
+                            </div>
+                            <button id="promo-again-btn" type="button" class="btn-cyber-outline btn-lift w-full px-5 py-3 mt-5 text-sm sm:text-base" data-i18n="promo.spinAgain">Крутить ещё раз</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ПРАВИЛА КЛУБА -->
+            <section id="rules" class="py-12 sm:py-16 md:py-20 section-bg">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                    <div class="text-center mb-8">
+                        <span class="label-classic">// RULES</span>
+                        <h2 class="title-classic text-2xl sm:text-4xl md:text-5xl font-bold mt-2 text-white" data-i18n="rules.title">Правила бойцовского клуба</h2>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="cyber-panel p-6">
+                            <h3 class="text-lg font-semibold mb-3" data-i18n="rules.mainTitle">Основные</h3>
+                            <ul class="text-[#bfb3a0] list-disc list-inside font-mono">
+                                <li data-i18n="rules.main1">Честь превыше всего — уважайте соперника.</li>
+                                <li data-i18n="rules.main2">Бой по правилам — безопасность и спортивный дух.</li>
+                                <li data-i18n="rules.main3">Запрещены запрещённые приёмы и агрессия вне ринга.</li>
+                            </ul>
+                        </div>
+                        <div class="cyber-panel p-6">
+                            <h3 class="text-lg font-semibold mb-3" data-i18n="rules.newcomersTitle">Для новичков</h3>
+                            <ul class="text-[#bfb3a0] list-disc list-inside font-mono">
+                                <li data-i18n="rules.new1">Перед первым боем обязательно пройти разминку и медосмотр.</li>
+                                <li data-i18n="rules.new2">Используйте защитную экипировку — шлем, капа, перчатки.</li>
+                                <li data-i18n="rules.new3">Следуйте указаниям тренера и рефери.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- КОНТАКТЫ -->
+            <section id="contacts" class="contact-section py-12 sm:py-16 md:py-20 section-bg-deep border-t border-[rgba(201,162,39,0.2)] mt-12 sm:mt-16">
+                <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-12">
+                    <div class="text-center mb-10 sm:mb-12">
+                        <span class="cyber-label">// CONTACT NODE</span>
+                        <h2 class="contact-title text-2xl sm:text-4xl md:text-5xl font-bold mt-2 text-white" data-i18n="contacts.title">Связь с клубом</h2>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-10">
+                        <div class="cyber-panel contact-card contact-card-address p-8">
+                            <h3 class="contact-card-title" data-i18n="contacts.addressTitle">Адрес</h3>
+                            <p class="text-[#ccc] font-mono" data-i18n="contacts.addressLine1">ул. Победы, 12</p>
+                            <p class="text-[#ccc] font-mono" data-i18n="contacts.addressLine2">Москва, Россия</p>
+                        </div>
+                        <div class="cyber-panel contact-card contact-card-phone p-8">
+                            <h3 class="contact-card-title" data-i18n="contacts.phoneTitle">Телефон</h3>
+                            <p class="text-[#ccc] font-mono">+7 (495) 123-45-67</p>
+                            <p class="text-[#ccc] font-mono">+7 (926) 987-65-43</p>
+                        </div>
+                        <div class="cyber-panel contact-card contact-card-hours p-8">
+                            <h3 class="contact-card-title" data-i18n="contacts.hoursTitle">Часы работы</h3>
+                            <p class="text-[#ccc] font-mono" data-i18n="contacts.hoursLine1">Пн–Пт: 08:00–22:00</p>
+                            <p class="text-[#ccc] font-mono" data-i18n="contacts.hoursLine2">Сб–Вс: 10:00–20:00</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
